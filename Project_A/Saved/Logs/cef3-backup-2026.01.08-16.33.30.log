@@ -1,0 +1,4 @@
+[20776:12684:0108/172814.901:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[20776:12684:0108/172814.983:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[20776:12684:0108/172834.346:ERROR:network_service_instance_impl.cc(608)] Network service crashed, restarting service.
+[20776:12684:0108/173330.889:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
