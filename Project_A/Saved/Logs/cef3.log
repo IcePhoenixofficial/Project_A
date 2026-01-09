@@ -1,12 +1,3 @@
-[3796:1360:0108/173341.340:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[3796:1360:0108/173341.458:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[11552:6544:0108/173349.982:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-D7BA5ECBC8B40027428FB6495E7FE161 will be ignored
-[3796:20840:0108/173356.669:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
-[3796:20840:0108/173356.804:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[3796:1360:0108/173356.827:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[3796:1360:0108/173356.834:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[3796:1360:0108/173356.834:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[3796:1360:0108/173356.834:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[13032:11280:0108/173619.886:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 3
-[13032:11280:0108/173619.886:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 5
-[3796:1360:0108/173620.447:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[18196:25032:0108/214957.433:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[18196:25032:0108/214957.503:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18196:25032:0108/220732.746:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
